@@ -14,25 +14,25 @@ Interested in database design, object-oriented programming, and data structures.
 
 ## Projects
 
-### [Taller Ruta 27](https://github.com/jimena-perez/Bases-IIFase)
+### [Taller Ruta 27](https://github.com/jimena-perez/vehicle-repair-db)
 
 `PostgreSQL` `PL/pgSQL`
 
 Relational database for a vehicle repair shop: 32 tables, business rules enforced through functions and triggers, concurrency control, and 250 automated checks. Built with Rachel Priscilla Ramírez González.
 
-### [Loan Manager](https://github.com/jimena-perez/ProyectoControlPrestamos)
+### [Loan Manager](https://github.com/jimena-perez/loan-manager)
 
 `Java` `Swing`
 
 Desktop application for tracking loaned items, with alerts, reports, and file-based persistence.
 
-### [World Cup Management System](https://github.com/jimena-perez/Sistema-de-campeonato-mundial)
+### [World Cup Management System](https://github.com/jimena-perez/world-cup-manager)
 
 `C++`
 
 Console application that manages teams, matches, and player statistics using singly, doubly, and circular linked lists.
 
-### [Wall Rose Store](https://github.com/jimena-perez/TIENDA_WALL_ROSE)
+### [Wall Rose Store](https://github.com/jimena-perez/wall-rose-store)
 
 `Java` `Swing`
 
