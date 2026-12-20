@@ -1,39 +1,28 @@
-# Jimena Pérez
+![Jimena Pérez, Computer Engineering student. PostgreSQL, Java, C++.](assets/banner.svg)
 
-Computer Engineering student at Instituto Tecnológico de Costa Rica (TEC).
-Interested in database design, object-oriented programming, and data structures.
+I study Computer Engineering at Instituto Tecnológico de Costa Rica (TEC). I'm interested in database design, object-oriented programming, and data structures.
 
-## Stack
-
-| Area | Technologies |
-|---|---|
-| Languages | Java, C++, SQL, PL/pgSQL, Python |
-| Databases | PostgreSQL |
-| Desktop UI | Java Swing |
-| Tools | Git, GitHub |
-
-## Projects
+## Featured project
 
 ### [Taller Ruta 27](https://github.com/jimena-perez/vehicle-repair-db)
 
-`PostgreSQL` `PL/pgSQL`
+A PostgreSQL database for a vehicle repair shop, built with Rachel Priscilla Ramírez González. The banner shows part of its schema.
 
-Relational database for a vehicle repair shop: 32 tables, business rules enforced through functions and triggers, concurrency control, and 250 automated checks. Built with Rachel Priscilla Ramírez González.
+| Tables | Triggers | Automated checks | Concurrency scenarios |
+|:---:|:---:|:---:|:---:|
+| **32** | **52** | **250** | **7** |
 
-### [Loan Manager](https://github.com/jimena-perez/loan-manager)
+## More projects
 
-`Java` `Swing`
+| Project | Description | Built with |
+|---|---|---|
+| [Loan Manager](https://github.com/jimena-perez/loan-manager) | Desktop app for tracking loaned items, with alerts and reports | Java, Swing |
+| [World Cup Management System](https://github.com/jimena-perez/world-cup-manager) | Console app built on singly, doubly, and circular linked lists | C++ |
+| [Wall Rose Store](https://github.com/jimena-perez/wall-rose-store) | Desktop app for customers, products, and purchase orders | Java, Swing |
 
-Desktop application for tracking loaned items, with alerts, reports, and file-based persistence.
+## Stack
 
-### [World Cup Management System](https://github.com/jimena-perez/world-cup-manager)
-
-`C++`
-
-Console application that manages teams, matches, and player statistics using singly, doubly, and circular linked lists.
-
-### [Wall Rose Store](https://github.com/jimena-perez/wall-rose-store)
-
-`Java` `Swing`
-
-Desktop application for managing customers, products, and purchase orders.
+**Languages:** Java, C++, SQL, PL/pgSQL, Python<br>
+**Database:** PostgreSQL<br>
+**Desktop UI:** Java Swing<br>
+**Tools:** Git, GitHub

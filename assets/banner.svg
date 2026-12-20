@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Jimena Pérez, Computer Engineering student</title>
+  <desc id="desc">Part of the vehicle-repair-db schema: cliente and vehiculo relate to orden_trabajo, which relates to propuesta and labor.</desc>
+  <style>
+    .sans { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, "SF Mono", Consolas, "Liberation Mono", monospace; font-size: 14px; }
+    .box  { fill: #17302b; stroke: #3f665d; }
+    .head { fill: #f1f4ee; font-weight: 600; }
+    .key  { fill: #efb765; }
+    .col  { fill: #b4c8c1; }
+    .rule { stroke: #3f665d; }
+    .link { fill: none; stroke: #84a89e; stroke-width: 1.5; }
+  </style>
+
+  <rect width="1200" height="320" rx="12" fill="#10231f"/>
+
+  <g class="sans">
+    <text x="56" y="150" font-size="64" font-weight="700" fill="#f1f4ee">Jimena Pérez</text>
+    <text x="58" y="194" font-size="26" fill="#b4c8c1">Computer Engineering student</text>
+    <text x="58" y="232" font-size="22" fill="#efb765">PostgreSQL, Java, C++</text>
+  </g>
+
+  <g class="link">
+    <path d="M760 95H778V173H796M786 173L796 168M786 173L796 178M766 90V100"/>
+    <path d="M760 223H778V199H796M786 199L796 194M786 199L796 204M766 218V228"/>
+    <path d="M976 147H994V121H1012M1002 121L1012 116M1002 121L1012 126M982 142V152"/>
+    <path d="M994 147V249H1012M1002 249L1012 244M1002 249L1012 254"/>
+  </g>
+
+  <g class="mono">
+    <rect class="box" x="610" y="52" width="150" height="88" rx="4"/>
+    <path class="rule" d="M610 82H760"/>
+    <text class="head" x="622" y="72">cliente</text>
+    <text class="key" x="622" y="100">cliente_id</text>
+    <text class="col" x="622" y="126">tipo_cliente</text>
+
+    <rect class="box" x="610" y="180" width="150" height="88" rx="4"/>
+    <path class="rule" d="M610 210H760"/>
+    <text class="head" x="622" y="200">vehiculo</text>
+    <text class="key" x="622" y="228">vin</text>
+    <text class="col" x="622" y="254">placa</text>
+
+    <rect class="box" x="796" y="104" width="180" height="114" rx="4"/>
+    <path class="rule" d="M796 134H976"/>
+    <text class="head" x="808" y="124">orden_trabajo</text>
+    <text class="key" x="808" y="152">orden_id</text>
+    <text class="col" x="808" y="178">cliente_factura_id</text>
+    <text class="col" x="808" y="204">vin</text>
+
+    <rect class="box" x="1012" y="52" width="150" height="88" rx="4"/>
+    <path class="rule" d="M1012 82H1162"/>
+    <text class="head" x="1024" y="72">propuesta</text>
+    <text class="key" x="1024" y="100">propuesta_id</text>
+    <text class="col" x="1024" y="126">orden_id</text>
+
+    <rect class="box" x="1012" y="180" width="150" height="88" rx="4"/>
+    <path class="rule" d="M1012 210H1162"/>
+    <text class="head" x="1024" y="200">labor</text>
+    <text class="key" x="1024" y="228">labor_id</text>
+    <text class="col" x="1024" y="254">orden_id</text>
+  </g>
+</svg>
