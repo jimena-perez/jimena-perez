@@ -46,6 +46,9 @@ I'm passionate about technology, problem-solving and building innovative solutio
   <a href="https://github.com/jimena-perez/loan-manager"><img src="assets/icons/card-loan-manager.svg" width="411" alt="Loan Management System: desktop app for tracking loaned items, with alerts, reports and local file storage. Java, Swing."></a>
   <a href="https://github.com/jimena-perez/world-cup-manager"><img src="assets/icons/card-world-cup-manager.svg" width="411" alt="World Cup Management System: console app for teams, matches and player statistics, built on singly, doubly and circular linked lists. C++."></a>
   <a href="https://github.com/jimena-perez/wall-rose-store"><img src="assets/icons/card-wall-rose-store.svg" width="411" alt="Wall Rose Store: desktop app for managing customers, products and purchase orders with stock checks. Java, Swing."></a>
+  <a href="https://github.com/JoanCordero/4line"><img src="assets/icons/card-4line.svg" width="411" alt="4LINE: two-player Connect Four and Memory, in real time from the browser or an Android app. Built with Joan Cordero. C#, Blazor, SignalR."></a>
+  <a href="https://github.com/jimena-perez/baby-shower-bingo"><img src="assets/icons/card-baby-shower-bingo.svg" width="411" alt="Baby Shower Bingo: real-time multiplayer bingo where guests join from a link, get a unique card and see each number as the host draws it. React, TypeScript, Supabase."></a>
+  <a href="https://github.com/jimena-perez/sin-pereza"><img src="assets/icons/card-sin-pereza.svg" width="411" alt="Sin pereza: running app for beginners with a 6-week plan up to 30 minutes nonstop, a run and walk timer, and voice and sound cues. JavaScript, HTML, CSS."></a>
 </p>
 
 <h2><img src="assets/icons/title-activity.svg" alt="GitHub activity"></h2>
